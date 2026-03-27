@@ -1,0 +1,6 @@
+Detection and Identification of Pills using Machine Learning Models. 
+
+Algorithm / Model Used: MobileNet Architecture.
+
+Training Accuracy: 98.00%. and 
+Validation Accuracy: 98.00%.
